@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: 867723fd85bf4654ba4539f249b9b53d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4163507079102557502
+    second: dragon-removebg-preview_0
+  - first:
+      213: 3844536698549823649
+    second: dragon-removebg-preview_1
+  - first:
+      213: 4483102858591719479
+    second: dragon-removebg-preview_2
+  - first:
+      213: -4186767563075735075
+    second: dragon-removebg-preview_3
+  - first:
+      213: -2057557497667081232
+    second: dragon-removebg-preview_4
+  - first:
+      213: -1469760113511638650
+    second: dragon-removebg-preview_5
+  - first:
+      213: 6628318775765490048
+    second: dragon-removebg-preview_6
+  - first:
+      213: -8010355922492702637
+    second: dragon-removebg-preview_7
+  - first:
+      213: -4151756478311259359
+    second: dragon-removebg-preview_8
+  - first:
+      213: -136710597796164422
+    second: dragon-removebg-preview_9
+  - first:
+      213: -8857240101933928321
+    second: dragon-removebg-preview_10
+  - first:
+      213: 7375683109764312137
+    second: dragon-removebg-preview_11
+  - first:
+      213: -7425529231817527352
+    second: dragon-removebg-preview_12
+  - first:
+      213: -2379648378560144775
+    second: dragon-removebg-preview_13
+  - first:
+      213: -8115686431417894929
+    second: dragon-removebg-preview_14
+  - first:
+      213: -2674596956870647189
+    second: dragon-removebg-preview_15
+  - first:
+      213: 7598652014453893046
+    second: dragon-removebg-preview_16
+  - first:
+      213: 7647525385169499595
+    second: dragon-removebg-preview_17
+  - first:
+      213: -194102199469530653
+    second: dragon-removebg-preview_18
+  - first:
+      213: -6662332580331453090
+    second: dragon-removebg-preview_19
+  - first:
+      213: 3096812131528085356
+    second: dragon-removebg-preview_20
+  - first:
+      213: 7516572781595624558
+    second: dragon-removebg-preview_21
+  - first:
+      213: -326258717770277384
+    second: dragon-removebg-preview_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: dragon-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 384
+        width: 116
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d6bb511afb7c930800000000000000
+      internalID: 4163507079102557502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 384
+        width: 116
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8e30312c98a5530800000000000000
+      internalID: 3844536698549823649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 117
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730d5e12c4e273e30800000000000000
+      internalID: 4483102858591719479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 384
+        width: 117
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd13eb5751d95e5c0800000000000000
+      internalID: -4186767563075735075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 261
+        width: 119
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbac967b561273e0800000000000000
+      internalID: -2057557497667081232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 258
+        width: 117
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689d911c6fc5a9be0800000000000000
+      internalID: -1469760113511638650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 259
+        width: 118
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089dd87eec48cfb50800000000000000
+      internalID: 6628318775765490048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 254
+        width: 105
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350406baabf75d090800000000000000
+      internalID: -8010355922492702637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 128
+        width: 114
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123a45cda7ff166c0800000000000000
+      internalID: -4151756478311259359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 128
+        width: 375
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc04558f6e4a1ef0800000000000000
+      internalID: -136710597796164422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 79
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7032e11e03c41580800000000000000
+      internalID: -8857240101933928321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1
+        width: 118
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ca955d5b0bb5660800000000000000
+      internalID: 7375683109764312137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 73
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfac3c718833f890800000000000000
+      internalID: -7425529231817527352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 3
+        width: 122
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a9699586ac9fed0800000000000000
+      internalID: -2379648378560144775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 52
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7f0ea703a4f5f80800000000000000
+      internalID: -8115686431417894929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 56
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6262640d3ce1ead0800000000000000
+      internalID: -2674596956870647189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 56
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7a45d6fb5d37960800000000000000
+      internalID: 7598652014453893046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 62
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc57fc9c1d7712a60800000000000000
+      internalID: 7647525385169499595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 59
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e12f76f3196e4df0800000000000000
+      internalID: -194102199469530653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 4
+        width: 120
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5505d511d3aa83a0800000000000000
+      internalID: -6662332580331453090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 4
+        width: 103
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f0adbd9361afa20800000000000000
+      internalID: 3096812131528085356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 53
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64806fce1b305860800000000000000
+      internalID: 7516572781595624558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dragon-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 29
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd9d6ebc65e87bf0800000000000000
+      internalID: -326258717770277384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      dragon-removebg-preview_0: 4163507079102557502
+      dragon-removebg-preview_1: 3844536698549823649
+      dragon-removebg-preview_10: -8857240101933928321
+      dragon-removebg-preview_11: 7375683109764312137
+      dragon-removebg-preview_12: -7425529231817527352
+      dragon-removebg-preview_13: -2379648378560144775
+      dragon-removebg-preview_14: -8115686431417894929
+      dragon-removebg-preview_15: -2674596956870647189
+      dragon-removebg-preview_16: 7598652014453893046
+      dragon-removebg-preview_17: 7647525385169499595
+      dragon-removebg-preview_18: -194102199469530653
+      dragon-removebg-preview_19: -6662332580331453090
+      dragon-removebg-preview_2: 4483102858591719479
+      dragon-removebg-preview_20: 3096812131528085356
+      dragon-removebg-preview_21: 7516572781595624558
+      dragon-removebg-preview_22: -326258717770277384
+      dragon-removebg-preview_3: -4186767563075735075
+      dragon-removebg-preview_4: -2057557497667081232
+      dragon-removebg-preview_5: -1469760113511638650
+      dragon-removebg-preview_6: 6628318775765490048
+      dragon-removebg-preview_7: -8010355922492702637
+      dragon-removebg-preview_8: -4151756478311259359
+      dragon-removebg-preview_9: -136710597796164422
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,639 @@
+fileFormatVersion: 2
+guid: 52944c6cb2496524c8d89320fe18ea9d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4832336652398599414
+    second: level1_loot-removebg-preview_0
+  - first:
+      213: 4439883263162281499
+    second: level1_loot-removebg-preview_1
+  - first:
+      213: 635218924865049043
+    second: level1_loot-removebg-preview_2
+  - first:
+      213: -2729702684653741660
+    second: level1_loot-removebg-preview_3
+  - first:
+      213: -6039063797367900507
+    second: level1_loot-removebg-preview_4
+  - first:
+      213: 6863011296992222421
+    second: level1_loot-removebg-preview_5
+  - first:
+      213: 2599925221167994802
+    second: level1_loot-removebg-preview_6
+  - first:
+      213: 2417660822831106700
+    second: level1_loot-removebg-preview_7
+  - first:
+      213: 470185416850448009
+    second: level1_loot-removebg-preview_8
+  - first:
+      213: -8162504784020990553
+    second: level1_loot-removebg-preview_9
+  - first:
+      213: 8954841495204849163
+    second: level1_loot-removebg-preview_10
+  - first:
+      213: -4384253107821110176
+    second: level1_loot-removebg-preview_11
+  - first:
+      213: -7045559473926822547
+    second: level1_loot-removebg-preview_12
+  - first:
+      213: -7269534509062401171
+    second: level1_loot-removebg-preview_13
+  - first:
+      213: 1387070750591188607
+    second: level1_loot-removebg-preview_14
+  - first:
+      213: 8175910230466067458
+    second: level1_loot-removebg-preview_15
+  - first:
+      213: -7761011644277324428
+    second: level1_loot-removebg-preview_16
+  - first:
+      213: -4967968188990001354
+    second: level1_loot-removebg-preview_17
+  - first:
+      213: -1284644580610826070
+    second: level1_loot-removebg-preview_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 97
+        width: 69
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc91512598ef0340800000000000000
+      internalID: 4832336652398599414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 93
+        width: 69
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e6df8ed42ad9d30800000000000000
+      internalID: 4439883263162281499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 91
+        width: 72
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1df232f30c0d800800000000000000
+      internalID: 635218924865049043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 154
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a998c2fed52e1ad0800000000000000
+      internalID: -2729702684653741660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 94
+        width: 39
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a6f6fdf87fe03ca0800000000000000
+      internalID: -6039063797367900507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 129
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dcd6bea9605e3f50800000000000000
+      internalID: 6863011296992222421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 136
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b71c42b63ac41420800000000000000
+      internalID: 2599925221167994802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 94
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a0a3485b14d8120800000000000000
+      internalID: 2417660822831106700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 95
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e90fd352f668600800000000000000
+      internalID: 470185416850448009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 98
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5900f4525f8be80800000000000000
+      internalID: -8162504784020990553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 7
+        width: 67
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06ec9525ecf54c70800000000000000
+      internalID: 8954841495204849163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 8
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c9be6f6010823c0800000000000000
+      internalID: -4384253107821110176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 57
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6524b8ccf4293e90800000000000000
+      internalID: -7045559473926822547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 13
+        width: 44
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6354e031ec6d1b90800000000000000
+      internalID: -7269534509062401171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 64
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e7257af7ddf3310800000000000000
+      internalID: 1387070750591188607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 7
+        width: 59
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c796a690ba67170800000000000000
+      internalID: 8175910230466067458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 53
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4750e2577095b4490800000000000000
+      internalID: -7761011644277324428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 15
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f6fc7e04b3e0bb0800000000000000
+      internalID: -4967968188990001354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_loot-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 33
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0af0e6f860c2ee0800000000000000
+      internalID: -1284644580610826070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      level1_loot-removebg-preview_0: 4832336652398599414
+      level1_loot-removebg-preview_1: 4439883263162281499
+      level1_loot-removebg-preview_10: 8954841495204849163
+      level1_loot-removebg-preview_11: -4384253107821110176
+      level1_loot-removebg-preview_12: -7045559473926822547
+      level1_loot-removebg-preview_13: -7269534509062401171
+      level1_loot-removebg-preview_14: 1387070750591188607
+      level1_loot-removebg-preview_15: 8175910230466067458
+      level1_loot-removebg-preview_16: -7761011644277324428
+      level1_loot-removebg-preview_17: -4967968188990001354
+      level1_loot-removebg-preview_18: -1284644580610826070
+      level1_loot-removebg-preview_2: 635218924865049043
+      level1_loot-removebg-preview_3: -2729702684653741660
+      level1_loot-removebg-preview_4: -6039063797367900507
+      level1_loot-removebg-preview_5: 6863011296992222421
+      level1_loot-removebg-preview_6: 2599925221167994802
+      level1_loot-removebg-preview_7: 2417660822831106700
+      level1_loot-removebg-preview_8: 470185416850448009
+      level1_loot-removebg-preview_9: -8162504784020990553
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

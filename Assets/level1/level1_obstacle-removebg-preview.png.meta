@@ -1,0 +1,509 @@
+fileFormatVersion: 2
+guid: 310d916fd9beb47469a4276af2f1d5eb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7138420152647654325
+    second: level1_obstacle-removebg-preview_0
+  - first:
+      213: 8303011982479278414
+    second: level1_obstacle-removebg-preview_1
+  - first:
+      213: -3050050778392083651
+    second: level1_obstacle-removebg-preview_2
+  - first:
+      213: 7121074012499676660
+    second: level1_obstacle-removebg-preview_3
+  - first:
+      213: -1689523884081758553
+    second: level1_obstacle-removebg-preview_4
+  - first:
+      213: 4330556332843931367
+    second: level1_obstacle-removebg-preview_5
+  - first:
+      213: 6293117720005816130
+    second: level1_obstacle-removebg-preview_6
+  - first:
+      213: -829001557651064136
+    second: level1_obstacle-removebg-preview_7
+  - first:
+      213: -317337104843970004
+    second: level1_obstacle-removebg-preview_8
+  - first:
+      213: 3317161962192403513
+    second: level1_obstacle-removebg-preview_9
+  - first:
+      213: -5684721117023145600
+    second: level1_obstacle-removebg-preview_10
+  - first:
+      213: 2058211408942496839
+    second: level1_obstacle-removebg-preview_11
+  - first:
+      213: -4818364974715613491
+    second: level1_obstacle-removebg-preview_12
+  - first:
+      213: -3837920861272323121
+    second: level1_obstacle-removebg-preview_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: level1_obstacle-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 75
+        width: 64
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb9d00de43c01360800000000000000
+      internalID: 7138420152647654325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_obstacle-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 76
+        width: 63
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e414d7528693a3370800000000000000
+      internalID: 8303011982479278414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_obstacle-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 79
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3349071afa0ca5d0800000000000000
+      internalID: -3050050778392083651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_obstacle-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 80
+        width: 61
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd0f46d51323d260800000000000000
+      internalID: 7121074012499676660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_obstacle-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 80
+        width: 219
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aeb4c99afa9d88e0800000000000000
+      internalID: -1689523884081758553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_obstacle-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 2
+        width: 60
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e61bfa5a0a391c30800000000000000
+      internalID: 4330556332843931367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_obstacle-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 3
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24fa9a65935a55750800000000000000
+      internalID: 6293117720005816130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_obstacle-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 2
+        width: 40
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba76fdb97bce74f0800000000000000
+      internalID: -829001557651064136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_obstacle-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 8
+        width: 20
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a69bf9597989bf0800000000000000
+      internalID: -317337104843970004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_obstacle-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 4
+        width: 26
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c7ae2ca3de80e20800000000000000
+      internalID: 3317161962192403513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_obstacle-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 2
+        width: 39
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0817ca45340db11b0800000000000000
+      internalID: -5684721117023145600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_obstacle-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1
+        width: 36
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c7cae1f5c309c10800000000000000
+      internalID: 2058211408942496839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_obstacle-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce44e3959ab12db0800000000000000
+      internalID: -4818364974715613491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level1_obstacle-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 1
+        width: 228
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb4dc39f47fcbac0800000000000000
+      internalID: -3837920861272323121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      level1_obstacle-removebg-preview_0: 7138420152647654325
+      level1_obstacle-removebg-preview_1: 8303011982479278414
+      level1_obstacle-removebg-preview_10: -5684721117023145600
+      level1_obstacle-removebg-preview_11: 2058211408942496839
+      level1_obstacle-removebg-preview_12: -4818364974715613491
+      level1_obstacle-removebg-preview_13: -3837920861272323121
+      level1_obstacle-removebg-preview_2: -3050050778392083651
+      level1_obstacle-removebg-preview_3: 7121074012499676660
+      level1_obstacle-removebg-preview_4: -1689523884081758553
+      level1_obstacle-removebg-preview_5: 4330556332843931367
+      level1_obstacle-removebg-preview_6: 6293117720005816130
+      level1_obstacle-removebg-preview_7: -829001557651064136
+      level1_obstacle-removebg-preview_8: -317337104843970004
+      level1_obstacle-removebg-preview_9: 3317161962192403513
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

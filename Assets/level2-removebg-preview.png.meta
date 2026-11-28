@@ -1,0 +1,1627 @@
+fileFormatVersion: 2
+guid: bfe259b783c6bbb4b8ed9f650c56b3ca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6812051956577762210
+    second: level2-removebg-preview_0
+  - first:
+      213: -2931920027092068080
+    second: level2-removebg-preview_1
+  - first:
+      213: -7280683547240405298
+    second: level2-removebg-preview_2
+  - first:
+      213: 1421686818889635855
+    second: level2-removebg-preview_3
+  - first:
+      213: 4847191826833479696
+    second: level2-removebg-preview_4
+  - first:
+      213: -3587463535094421779
+    second: level2-removebg-preview_5
+  - first:
+      213: 1197721928819187066
+    second: level2-removebg-preview_6
+  - first:
+      213: -5063930472888501142
+    second: level2-removebg-preview_7
+  - first:
+      213: -3123499549905426193
+    second: level2-removebg-preview_8
+  - first:
+      213: 1419370956502186169
+    second: level2-removebg-preview_9
+  - first:
+      213: 646747085488239540
+    second: level2-removebg-preview_10
+  - first:
+      213: -8075489973260326783
+    second: level2-removebg-preview_11
+  - first:
+      213: 493917762456957047
+    second: level2-removebg-preview_12
+  - first:
+      213: 7416901694201390925
+    second: level2-removebg-preview_13
+  - first:
+      213: 3784506101742223458
+    second: level2-removebg-preview_14
+  - first:
+      213: -465470584883186332
+    second: level2-removebg-preview_15
+  - first:
+      213: 4273232748761493359
+    second: level2-removebg-preview_16
+  - first:
+      213: -5862419953129459377
+    second: level2-removebg-preview_17
+  - first:
+      213: 2786275088307153327
+    second: level2-removebg-preview_18
+  - first:
+      213: 8472012678569234380
+    second: level2-removebg-preview_19
+  - first:
+      213: 389571862259031966
+    second: level2-removebg-preview_20
+  - first:
+      213: -1002134031968850328
+    second: level2-removebg-preview_21
+  - first:
+      213: -2007969917511681436
+    second: level2-removebg-preview_22
+  - first:
+      213: 3869812882556803191
+    second: level2-removebg-preview_23
+  - first:
+      213: 8911962293859848421
+    second: level2-removebg-preview_24
+  - first:
+      213: 6880751738432560917
+    second: level2-removebg-preview_25
+  - first:
+      213: -8905675634520631847
+    second: level2-removebg-preview_26
+  - first:
+      213: -3773703940659732006
+    second: level2-removebg-preview_27
+  - first:
+      213: 3993708658243321289
+    second: level2-removebg-preview_28
+  - first:
+      213: -5064234585577829670
+    second: level2-removebg-preview_29
+  - first:
+      213: 3796763085713337576
+    second: level2-removebg-preview_30
+  - first:
+      213: -2340492508271421026
+    second: level2-removebg-preview_31
+  - first:
+      213: -4883962829453156739
+    second: level2-removebg-preview_32
+  - first:
+      213: -4675108718322955018
+    second: level2-removebg-preview_33
+  - first:
+      213: 4146619509956017634
+    second: level2-removebg-preview_34
+  - first:
+      213: -5158889259977529906
+    second: level2-removebg-preview_35
+  - first:
+      213: -7740843802299018090
+    second: level2-removebg-preview_36
+  - first:
+      213: -7725036624924209118
+    second: level2-removebg-preview_37
+  - first:
+      213: -5601599940494091774
+    second: level2-removebg-preview_38
+  - first:
+      213: 1144970308673259011
+    second: level2-removebg-preview_39
+  - first:
+      213: -6615377706693456746
+    second: level2-removebg-preview_40
+  - first:
+      213: -4945243856868295606
+    second: level2-removebg-preview_41
+  - first:
+      213: 6876573043703537905
+    second: level2-removebg-preview_42
+  - first:
+      213: 901361710135167164
+    second: level2-removebg-preview_43
+  - first:
+      213: 2816063085812965383
+    second: level2-removebg-preview_44
+  - first:
+      213: -45302702328934467
+    second: level2-removebg-preview_45
+  - first:
+      213: -7308968616989143696
+    second: level2-removebg-preview_46
+  - first:
+      213: 2461448662417120063
+    second: level2-removebg-preview_47
+  - first:
+      213: 2717073173825901858
+    second: level2-removebg-preview_48
+  - first:
+      213: 2621022933238512193
+    second: level2-removebg-preview_49
+  - first:
+      213: 3181968046118454909
+    second: level2-removebg-preview_50
+  - first:
+      213: 7529936311144479115
+    second: level2-removebg-preview_51
+  - first:
+      213: 1505157770982352215
+    second: level2-removebg-preview_52
+  - first:
+      213: -8933844563987475083
+    second: level2-removebg-preview_53
+  - first:
+      213: -8304180777853353233
+    second: level2-removebg-preview_54
+  - first:
+      213: 7892340506126581693
+    second: level2-removebg-preview_55
+  - first:
+      213: -5169296632454309559
+    second: level2-removebg-preview_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: level2-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 236
+        width: 161
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e548da856dab671a0800000000000000
+      internalID: -6812051956577762210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 321
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019d253f44abf47d0800000000000000
+      internalID: -2931920027092068080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 322
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec664b473e0d5fa90800000000000000
+      internalID: -7280683547240405298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 322
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0895cd11a8dab310800000000000000
+      internalID: 1421686818889635855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 323
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0181694f84fa44340800000000000000
+      internalID: 4847191826833479696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 322
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6a70a0ce4c63ec0800000000000000
+      internalID: -3587463535094421779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 323
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d96fa9fb92f9010800000000000000
+      internalID: 1197721928819187066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 322
+        width: 39
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c7434901e49b9b0800000000000000
+      internalID: -5063930472888501142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 322
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe86bc755b917a4d0800000000000000
+      internalID: -3123499549905426193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 277
+        width: 40
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8b1d26d5e92b310800000000000000
+      internalID: 1419370956502186169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 278
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3bb023c05b9f800800000000000000
+      internalID: 646747085488239540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 278
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188e694b7a81eef80800000000000000
+      internalID: -8075489973260326783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 278
+        width: 39
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770b08b869fbad600800000000000000
+      internalID: 493917762456957047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 278
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47edd06bc02ee660800000000000000
+      internalID: 7416901694201390925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 236
+        width: 201
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260c4a49f34458430800000000000000
+      internalID: 3784506101742223458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 278
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465f4ae18f05a89f0800000000000000
+      internalID: -465470584883186332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 249
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6fae706b829d4b30800000000000000
+      internalID: 4273232748761493359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 234
+        width: 39
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f417e81fc1084aea0800000000000000
+      internalID: -5862419953129459377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 193
+        width: 39
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa961153e66daa620800000000000000
+      internalID: 2786275088307153327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 193
+        width: 39
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf89bef4a2a29570800000000000000
+      internalID: 8472012678569234380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 244
+        width: 38
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9fdf607b89086500800000000000000
+      internalID: 389571862259031966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 236
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86eaa2f4864b712f0800000000000000
+      internalID: -1002134031968850328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 193
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46abb0baff14224e0800000000000000
+      internalID: -2007969917511681436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 193
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7785704405654b530800000000000000
+      internalID: 3869812882556803191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 193
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e011391d76adab70800000000000000
+      internalID: 8911962293859848421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 193
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f9ce410475d7f50800000000000000
+      internalID: 6880751738432560917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 193
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5db87d13fa86480800000000000000
+      internalID: -8905675634520631847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 193
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad12c79824c11abc0800000000000000
+      internalID: -3773703940659732006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_28
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 193
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cdbef67dd08c6730800000000000000
+      internalID: 3993708658243321289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_29
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 133
+        width: 81
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adac263d97938b9b0800000000000000
+      internalID: -5064234585577829670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_30
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 139
+        width: 12
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec624c09efc0b430800000000000000
+      internalID: 3796763085713337576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_31
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 148
+        width: 10
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99d405d676e48fd0800000000000000
+      internalID: -2340492508271421026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_32
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 139
+        width: 10
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e9b36deada83cb0800000000000000
+      internalID: -4883962829453156739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_33
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 149
+        width: 21
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc4706f36dae1fb0800000000000000
+      internalID: -4675108718322955018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_34
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 141
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2edf1ad7970cb8930800000000000000
+      internalID: 4146619509956017634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_35
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 141
+        width: 39
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5267f0d81f768b0800000000000000
+      internalID: -5158889259977529906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_36
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 72
+        width: 99
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694de26139ff29490800000000000000
+      internalID: -7740843802299018090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_37
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 137
+        width: 180
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220928e5e182bc490800000000000000
+      internalID: -7725036624924209118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_38
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 138
+        width: 70
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a100d588e1342b0800000000000000
+      internalID: -5601599940494091774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_39
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 145
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306c6deed60c3ef00800000000000000
+      internalID: 1144970308673259011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_40
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 72
+        width: 182
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69c8f7986057134a0800000000000000
+      internalID: -6615377706693456746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_41
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 78
+        width: 69
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cbea7c9e6fe5bb0800000000000000
+      internalID: -4945243856868295606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_42
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 80
+        width: 35
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0e9f5efbe7e6f50800000000000000
+      internalID: 6876573043703537905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_43
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 79
+        width: 35
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8ceb223b7428c00800000000000000
+      internalID: 901361710135167164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_44
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 77
+        width: 41
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700e8f6d47aa41720800000000000000
+      internalID: 2816063085812965383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_45
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 88
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf8158ae6d0f5ff0800000000000000
+      internalID: -45302702328934467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_46
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 88
+        width: 38
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d42e574c3519a90800000000000000
+      internalID: -7308968616989143696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_47
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 88
+        width: 39
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b9b346482d82220800000000000000
+      internalID: 2461448662417120063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_48
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 9
+        width: 53
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225d2aae7abf4b520800000000000000
+      internalID: 2717073173825901858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_49
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 72
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a75d3987ebf5420800000000000000
+      internalID: 2621022933238512193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_50
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 11
+        width: 28
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76c883441f982c20800000000000000
+      internalID: 3181968046118454909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_51
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 16
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89f41ffd25bf7860800000000000000
+      internalID: 7529936311144479115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_52
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 16
+        width: 96
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755625e940563e410800000000000000
+      internalID: 1505157770982352215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_53
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 16
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575d8fcd3bb940480800000000000000
+      internalID: -8933844563987475083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_54
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 16
+        width: 272
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe28c69749f91cc80800000000000000
+      internalID: -8304180777853353233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_55
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 9
+        width: 26
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbff91affd9378d60800000000000000
+      internalID: 7892340506126581693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level2-removebg-preview_56
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 46
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94910f3d918f248b0800000000000000
+      internalID: -5169296632454309559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      level2-removebg-preview_0: -6812051956577762210
+      level2-removebg-preview_1: -2931920027092068080
+      level2-removebg-preview_10: 646747085488239540
+      level2-removebg-preview_11: -8075489973260326783
+      level2-removebg-preview_12: 493917762456957047
+      level2-removebg-preview_13: 7416901694201390925
+      level2-removebg-preview_14: 3784506101742223458
+      level2-removebg-preview_15: -465470584883186332
+      level2-removebg-preview_16: 4273232748761493359
+      level2-removebg-preview_17: -5862419953129459377
+      level2-removebg-preview_18: 2786275088307153327
+      level2-removebg-preview_19: 8472012678569234380
+      level2-removebg-preview_2: -7280683547240405298
+      level2-removebg-preview_20: 389571862259031966
+      level2-removebg-preview_21: -1002134031968850328
+      level2-removebg-preview_22: -2007969917511681436
+      level2-removebg-preview_23: 3869812882556803191
+      level2-removebg-preview_24: 8911962293859848421
+      level2-removebg-preview_25: 6880751738432560917
+      level2-removebg-preview_26: -8905675634520631847
+      level2-removebg-preview_27: -3773703940659732006
+      level2-removebg-preview_28: 3993708658243321289
+      level2-removebg-preview_29: -5064234585577829670
+      level2-removebg-preview_3: 1421686818889635855
+      level2-removebg-preview_30: 3796763085713337576
+      level2-removebg-preview_31: -2340492508271421026
+      level2-removebg-preview_32: -4883962829453156739
+      level2-removebg-preview_33: -4675108718322955018
+      level2-removebg-preview_34: 4146619509956017634
+      level2-removebg-preview_35: -5158889259977529906
+      level2-removebg-preview_36: -7740843802299018090
+      level2-removebg-preview_37: -7725036624924209118
+      level2-removebg-preview_38: -5601599940494091774
+      level2-removebg-preview_39: 1144970308673259011
+      level2-removebg-preview_4: 4847191826833479696
+      level2-removebg-preview_40: -6615377706693456746
+      level2-removebg-preview_41: -4945243856868295606
+      level2-removebg-preview_42: 6876573043703537905
+      level2-removebg-preview_43: 901361710135167164
+      level2-removebg-preview_44: 2816063085812965383
+      level2-removebg-preview_45: -45302702328934467
+      level2-removebg-preview_46: -7308968616989143696
+      level2-removebg-preview_47: 2461448662417120063
+      level2-removebg-preview_48: 2717073173825901858
+      level2-removebg-preview_49: 2621022933238512193
+      level2-removebg-preview_5: -3587463535094421779
+      level2-removebg-preview_50: 3181968046118454909
+      level2-removebg-preview_51: 7529936311144479115
+      level2-removebg-preview_52: 1505157770982352215
+      level2-removebg-preview_53: -8933844563987475083
+      level2-removebg-preview_54: -8304180777853353233
+      level2-removebg-preview_55: 7892340506126581693
+      level2-removebg-preview_56: -5169296632454309559
+      level2-removebg-preview_6: 1197721928819187066
+      level2-removebg-preview_7: -5063930472888501142
+      level2-removebg-preview_8: -3123499549905426193
+      level2-removebg-preview_9: 1419370956502186169
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
