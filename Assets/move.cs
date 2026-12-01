@@ -5,8 +5,8 @@ public class Move : MonoBehaviour
     public Animator anim;
     public Rigidbody2D rb;
 
-    public float moveSpeed = 5f;
-    public float jumpForce = 8f;
+    public float moveSpeed = 16f;
+    public float jumpForce = 15f;
 
     public Transform groundcheck;
     public float groundCheckRadius = 0.1f;
