@@ -12,7 +12,7 @@ public class StageGate : MonoBehaviour
     public int crystalNeeded = 3;
 
     [Header("Next stage")]
-    public string nextSceneName = "";   // leave empty until Stage 2 exists
+    public string nextSceneName = "level3";   // leave empty until Stage 2 exists
 
     [Header("Message")]
     public TMP_Text messageText;
@@ -73,7 +73,9 @@ public class StageGate : MonoBehaviour
             Debug.Log("Gate opened. All materials collected.");
 
             if (!string.IsNullOrEmpty(nextSceneName))
+            {
                 SceneManager.LoadScene(nextSceneName);
+            }
         }
         else
         {
