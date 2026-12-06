@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "game.slnx"
+    "dotnet.defaultSolution": "game-2026-11-28_16-51-03.slnx"
 }
