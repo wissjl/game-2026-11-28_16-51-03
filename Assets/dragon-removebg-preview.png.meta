@@ -197,12 +197,12 @@ TextureImporter:
       name: dragon-removebg-preview_0
       rect:
         serializedVersion: 2
-        x: 7
-        y: 384
-        width: 116
-        height: 103
+        x: 0
+        y: 375
+        width: 125
+        height: 125
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -219,12 +219,12 @@ TextureImporter:
       name: dragon-removebg-preview_1
       rect:
         serializedVersion: 2
-        x: 132
-        y: 384
-        width: 116
-        height: 103
+        x: 125
+        y: 375
+        width: 125
+        height: 125
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -241,12 +241,12 @@ TextureImporter:
       name: dragon-removebg-preview_2
       rect:
         serializedVersion: 2
-        x: 256
-        y: 384
-        width: 117
-        height: 103
+        x: 250
+        y: 375
+        width: 125
+        height: 125
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -263,12 +263,12 @@ TextureImporter:
       name: dragon-removebg-preview_3
       rect:
         serializedVersion: 2
-        x: 381
-        y: 384
-        width: 117
-        height: 103
+        x: 375
+        y: 375
+        width: 125
+        height: 125
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -285,12 +285,12 @@ TextureImporter:
       name: dragon-removebg-preview_4
       rect:
         serializedVersion: 2
-        x: 7
-        y: 261
-        width: 119
-        height: 110
+        x: 0
+        y: 250
+        width: 125
+        height: 125
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -307,12 +307,12 @@ TextureImporter:
       name: dragon-removebg-preview_5
       rect:
         serializedVersion: 2
-        x: 133
-        y: 258
-        width: 117
-        height: 109
+        x: 125
+        y: 250
+        width: 125
+        height: 125
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -329,12 +329,12 @@ TextureImporter:
       name: dragon-removebg-preview_6
       rect:
         serializedVersion: 2
-        x: 258
-        y: 259
-        width: 118
-        height: 112
+        x: 250
+        y: 250
+        width: 125
+        height: 125
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -351,12 +351,12 @@ TextureImporter:
       name: dragon-removebg-preview_7
       rect:
         serializedVersion: 2
-        x: 384
-        y: 254
-        width: 105
-        height: 119
+        x: 375
+        y: 250
+        width: 125
+        height: 125
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -373,12 +373,12 @@ TextureImporter:
       name: dragon-removebg-preview_8
       rect:
         serializedVersion: 2
-        x: 12
-        y: 128
-        width: 114
-        height: 115
+        x: 0
+        y: 125
+        width: 125
+        height: 125
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -396,11 +396,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 125
-        y: 128
-        width: 375
-        height: 115
+        y: 125
+        width: 125
+        height: 125
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -417,12 +417,12 @@ TextureImporter:
       name: dragon-removebg-preview_10
       rect:
         serializedVersion: 2
-        x: 3
-        y: 79
-        width: 13
-        height: 18
+        x: 250
+        y: 125
+        width: 125
+        height: 125
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -439,12 +439,12 @@ TextureImporter:
       name: dragon-removebg-preview_11
       rect:
         serializedVersion: 2
-        x: 7
-        y: 1
-        width: 118
-        height: 120
+        x: 375
+        y: 125
+        width: 125
+        height: 125
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -461,12 +461,12 @@ TextureImporter:
       name: dragon-removebg-preview_12
       rect:
         serializedVersion: 2
-        x: 128
-        y: 73
-        width: 10
-        height: 11
+        x: 0
+        y: 0
+        width: 125
+        height: 125
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -483,12 +483,12 @@ TextureImporter:
       name: dragon-removebg-preview_13
       rect:
         serializedVersion: 2
-        x: 129
-        y: 3
-        width: 122
-        height: 114
+        x: 125
+        y: 0
+        width: 125
+        height: 125
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -505,12 +505,12 @@ TextureImporter:
       name: dragon-removebg-preview_14
       rect:
         serializedVersion: 2
-        x: 396
-        y: 52
-        width: 16
-        height: 19
+        x: 250
+        y: 0
+        width: 125
+        height: 125
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -527,12 +527,12 @@ TextureImporter:
       name: dragon-removebg-preview_15
       rect:
         serializedVersion: 2
-        x: 433
-        y: 56
-        width: 14
-        height: 17
+        x: 375
+        y: 0
+        width: 125
+        height: 125
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -545,165 +545,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: dragon-removebg-preview_16
-      rect:
-        serializedVersion: 2
-        x: 448
-        y: 56
-        width: 10
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6b7a45d6fb5d37960800000000000000
-      internalID: 7598652014453893046
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: dragon-removebg-preview_17
-      rect:
-        serializedVersion: 2
-        x: 453
-        y: 62
-        width: 12
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bc57fc9c1d7712a60800000000000000
-      internalID: 7647525385169499595
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: dragon-removebg-preview_18
-      rect:
-        serializedVersion: 2
-        x: 467
-        y: 59
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3e12f76f3196e4df0800000000000000
-      internalID: -194102199469530653
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: dragon-removebg-preview_19
-      rect:
-        serializedVersion: 2
-        x: 253
-        y: 4
-        width: 120
-        height: 55
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e5505d511d3aa83a0800000000000000
-      internalID: -6662332580331453090
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: dragon-removebg-preview_20
-      rect:
-        serializedVersion: 2
-        x: 378
-        y: 4
-        width: 103
-        height: 54
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c6f0adbd9361afa20800000000000000
-      internalID: 3096812131528085356
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: dragon-removebg-preview_21
-      rect:
-        serializedVersion: 2
-        x: 423
-        y: 53
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e64806fce1b305860800000000000000
-      internalID: 7516572781595624558
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: dragon-removebg-preview_22
-      rect:
-        serializedVersion: 2
-        x: 469
-        y: 29
-        width: 13
-        height: 8
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8fd9d6ebc65e87bf0800000000000000
-      internalID: -326258717770277384
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 677a624d0a6ee774e916e1b5bcc93513
     internalID: 0
     vertices: []
     indices: 
@@ -711,7 +557,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":125.0,"y":125.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       dragon-removebg-preview_0: 4163507079102557502
       dragon-removebg-preview_1: 3844536698549823649
@@ -721,14 +569,7 @@ TextureImporter:
       dragon-removebg-preview_13: -2379648378560144775
       dragon-removebg-preview_14: -8115686431417894929
       dragon-removebg-preview_15: -2674596956870647189
-      dragon-removebg-preview_16: 7598652014453893046
-      dragon-removebg-preview_17: 7647525385169499595
-      dragon-removebg-preview_18: -194102199469530653
-      dragon-removebg-preview_19: -6662332580331453090
       dragon-removebg-preview_2: 4483102858591719479
-      dragon-removebg-preview_20: 3096812131528085356
-      dragon-removebg-preview_21: 7516572781595624558
-      dragon-removebg-preview_22: -326258717770277384
       dragon-removebg-preview_3: -4186767563075735075
       dragon-removebg-preview_4: -2057557497667081232
       dragon-removebg-preview_5: -1469760113511638650
