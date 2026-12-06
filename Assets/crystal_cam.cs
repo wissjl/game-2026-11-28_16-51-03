@@ -9,13 +9,21 @@ public class crystal_cam : MonoBehaviour
     public CinemachineCamera forge_cam;
     public CinemachineCamera crystal_camera;
 
-    [Header("Player")]
-    public Move playerMovement;
+    [Header("Players")]
+    public GameObject normalPlayer;
+    public GameObject swordPlayer;
 
     [Header("Puzzle")]
     public PuzzleManager puzzleManager;
 
+    private Move playerMovement;
     private bool triggered = false;
+
+    private void Start()
+    {
+        if (swordPlayer != null)
+            swordPlayer.SetActive(false);
+    }
 
     public void focus_On_Crystal()
     {
@@ -40,49 +48,49 @@ public class crystal_cam : MonoBehaviour
 
         playerMovement = other.GetComponent<Move>();
 
-        // Stop the player.
         if (playerMovement != null)
-        {
             playerMovement.enabled = false;
-        }
 
         Rigidbody2D rb = other.GetComponent<Rigidbody2D>();
 
         if (rb != null)
-        {
             rb.linearVelocity = Vector2.zero;
-        }
 
-        // Stop the player's animation.
         Animator anim = other.GetComponent<Animator>();
 
         if (anim != null)
-        {
             anim.SetInteger("ani", 0);
-        }
 
-        // Focus the Crystal Temple camera.
         focus_On_Crystal();
 
-        // Start the puzzle.
         if (puzzleManager != null)
-        {
             puzzleManager.StartGame();
-        }
         else
-        {
             Debug.LogError("PuzzleManager is not assigned!");
-        }
     }
 
     // Called when the puzzle is completed.
-    public void ReturnToGameplay()
+    public void TransformPlayer()
     {
+        if (normalPlayer == null || swordPlayer == null)
+        {
+            Debug.LogError("Player references are missing!");
+            return;
+        }
+
+        // Deactivate the normal player.
+        normalPlayer.SetActive(false);
+
+        // Activate the sword player at its own predefined position.
+        swordPlayer.SetActive(true);
+
+        // Update the gameplay camera target.
+        if (gameplay_cam != null)
+            gameplay_cam.Target.TrackingTarget = swordPlayer.transform;
+
+        // Return to gameplay.
         focus_On_Gameplay();
 
-        if (playerMovement != null)
-        {
-            playerMovement.enabled = true;
-        }
+        Debug.Log("Crystal Sword unlocked!");
     }
 }

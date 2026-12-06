@@ -11,8 +11,13 @@ public class PuzzleManager : MonoBehaviour
 
     public float snapDistance = 35f;
 
+    [Header("Crystal Reward")]
+    public crystal_cam crystalCamera;
+
     private List<HashSet<PuzzlePiece>> groups =
         new List<HashSet<PuzzlePiece>>();
+
+    private bool puzzleCompleted = false;
 
     private void Start()
     {
@@ -30,7 +35,6 @@ public class PuzzleManager : MonoBehaviour
         }
     }
 
-    // Calculates the correct center position of a piece.
     public Vector2 GetTargetPosition(int index)
     {
         int row = index / 3;
@@ -48,7 +52,6 @@ public class PuzzleManager : MonoBehaviour
         return new Vector2(x, y);
     }
 
-    // Returns the group containing a particular piece.
     public HashSet<PuzzlePiece> FindGroup(PuzzlePiece piece)
     {
         foreach (HashSet<PuzzlePiece> group in groups)
@@ -60,9 +63,11 @@ public class PuzzleManager : MonoBehaviour
         return null;
     }
 
-    // Called when the player releases a piece.
     public void TryPlace(PuzzlePiece piece)
     {
+        if (puzzleCompleted)
+            return;
+
         HashSet<PuzzlePiece> currentGroup = FindGroup(piece);
 
         if (currentGroup == null)
@@ -75,11 +80,9 @@ public class PuzzleManager : MonoBehaviour
             target
         );
 
-        // Is the dragged piece close enough to its correct position?
         if (distance > snapDistance)
             return;
 
-        // Move the entire group by the same amount.
         Vector2 difference = target - piece.Rect.anchoredPosition;
 
         foreach (PuzzlePiece member in currentGroup)
@@ -88,7 +91,6 @@ public class PuzzleManager : MonoBehaviour
             member.isPlaced = true;
         }
 
-        // Look for neighboring groups that can connect.
         MergeNeighborGroups(currentGroup);
 
         Debug.Log("Placed piece: " + piece.index);
@@ -104,8 +106,8 @@ public class PuzzleManager : MonoBehaviour
         {
             merged = false;
 
-            // Find a group containing a correct neighboring piece.
-            foreach (PuzzlePiece member in  new List<PuzzlePiece>(currentGroup))
+            foreach (PuzzlePiece member in
+                     new List<PuzzlePiece>(currentGroup))
             {
                 foreach (HashSet<PuzzlePiece> otherGroup in
                          new List<HashSet<PuzzlePiece>>(groups))
@@ -117,11 +119,8 @@ public class PuzzleManager : MonoBehaviour
                     {
                         if (other.isPlaced && AreNeighbors(member, other))
                         {
-                            // Add every piece from the other group.
                             foreach (PuzzlePiece item in otherGroup)
-                            {
                                 currentGroup.Add(item);
-                            }
 
                             groups.Remove(otherGroup);
 
@@ -141,7 +140,6 @@ public class PuzzleManager : MonoBehaviour
         } while (merged);
     }
 
-    // Checks whether two pieces are neighbors in the original image.
     private bool AreNeighbors(PuzzlePiece a, PuzzlePiece b)
     {
         int rowA = a.index / 3;
@@ -150,26 +148,44 @@ public class PuzzleManager : MonoBehaviour
         int rowB = b.index / 3;
         int colB = b.index % 3;
 
-        int rowDifference = Mathf.Abs(rowA - rowB);
-        int colDifference = Mathf.Abs(colA - colB);
-
-        return rowDifference + colDifference == 1;
+        return Mathf.Abs(rowA - rowB) +
+               Mathf.Abs(colA - colB) == 1;
     }
 
     private void CheckVictory()
     {
-        if (groups.Count == 1 && groups[0].Count == 9)
+        if (!puzzleCompleted &&
+            groups.Count == 1 &&
+            groups[0].Count == 9)
         {
+            puzzleCompleted = true;
+
             Debug.Log("THE RUNE IS COMPLETE!");
-            Invoke(nameof(HidePuzzleWindow), 1f);
+
+            Invoke(nameof(CompletePuzzle), 1f);
         }
     }
+
+    private void CompletePuzzle()
+    {
+        HidePuzzleWindow();
+
+        if (crystalCamera != null)
+        {
+            crystalCamera.TransformPlayer();
+        }
+        else
+        {
+            Debug.LogError("Crystal Camera is not assigned!");
+        }
+    }
+
     public void StartGame()
     {
         puzzleWindow.SetActive(true);
-
         Debug.Log("Crystal Temple puzzle started!");
     }
+
     public void HidePuzzleWindow()
     {
         puzzleWindow.SetActive(false);

@@ -10,6 +10,7 @@ public class BossIntro : MonoBehaviour
     public float fadeTime = 1f;
     public float holdTime = 1.5f;
     public float firstDelay = 0.5f;
+    public float runDuration = 2f;
 
     void Start()
     {
@@ -45,8 +46,15 @@ public class BossIntro : MonoBehaviour
         foreach (GameObject g in hideDuringIntro)
             if (g != null) g.SetActive(true);
 
-        if (move != null) move.enabled = true;
-        if (boss != null) boss.StartFight();
+        // Start the boss fight.
+        if (boss != null)
+            boss.StartFight();
+
+        // Run the hero automatically after the intro.
+        if (move != null)
+        {
+            yield return StartCoroutine(AutomaticRun(move));
+        }
     }
 
     IEnumerator Fade(float from, float to)
@@ -60,5 +68,39 @@ public class BossIntro : MonoBehaviour
             yield return null;
         }
         if (titleGroup != null) titleGroup.alpha = to;
+    }
+    IEnumerator AutomaticRun(MoveSword move)
+    {
+        Rigidbody2D rb = move.GetComponent<Rigidbody2D>();
+        Animator anim = move.GetComponent<Animator>();
+
+        // Disable player input during automatic running.
+        move.enabled = false;
+
+        // Face right.
+        Vector3 scale = move.transform.localScale;
+        scale.x = Mathf.Abs(scale.x);
+        move.transform.localScale = scale;
+
+        // Running animation.
+        if (anim != null)
+            anim.SetInteger("anima", 3);
+
+        // Move right.
+        if (rb != null)
+            rb.linearVelocity = new Vector2(move.moveSpeed, rb.linearVelocity.y);
+
+        yield return new WaitForSeconds(runDuration);
+
+        // Stop horizontal movement.
+        if (rb != null)
+            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+
+        // Return to idle.
+        if (anim != null)
+            anim.SetInteger("anima", 0);
+
+        // Restore player control.
+        move.enabled = true;
     }
 }

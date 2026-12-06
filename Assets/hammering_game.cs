@@ -156,6 +156,7 @@ public class DynamicHammerSlider : MonoBehaviour
 
         cam.EnablePlayerMovement();
         Invoke(nameof(HideGame), 1.5f);
+        
     }
     void HideGame()
     {

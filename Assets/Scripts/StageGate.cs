@@ -1,3 +1,4 @@
+
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -12,7 +13,7 @@ public class StageGate : MonoBehaviour
     public int crystalNeeded = 3;
 
     [Header("Next stage")]
-    public string nextSceneName = "level3";   // leave empty until Stage 2 exists
+    public string nextSceneName = "level2";
 
     [Header("Message")]
     public TMP_Text messageText;
@@ -22,8 +23,12 @@ public class StageGate : MonoBehaviour
     public Sprite closedSprite;
     public Sprite openSprite;
 
+    [Header("Transition")]
+    public float transitionDelay = 1f;
+
     private SpriteRenderer sr;
     private Coroutine messageRoutine;
+    private bool isLoading = false;
 
     void Awake()
     {
@@ -51,7 +56,9 @@ public class StageGate : MonoBehaviour
 
     bool IsComplete()
     {
-        if (Inventory.Instance == null) return false;
+        if (Inventory.Instance == null)
+            return false;
+
         return Inventory.Instance.Has(ItemType.Wood, woodNeeded)
             && Inventory.Instance.Has(ItemType.Iron, ironNeeded)
             && Inventory.Instance.Has(ItemType.Crystal, crystalNeeded);
@@ -59,23 +66,26 @@ public class StageGate : MonoBehaviour
 
     void UpdateVisual()
     {
-        if (sr == null || closedSprite == null || openSprite == null) return;
+        if (sr == null || closedSprite == null || openSprite == null)
+            return;
+
         sr.sprite = IsComplete() ? openSprite : closedSprite;
     }
 
-    void OnTriggerEnter2D(Collider2D other)
+    private void OnTriggerEnter2D(Collider2D other)
     {
-        if (!other.CompareTag("Player")) return;
+        if (!other.CompareTag("Player") || isLoading)
+            return;
 
         if (IsComplete())
         {
+            isLoading = true;
+
             ShowMessage("Stage complete!");
+
             Debug.Log("Gate opened. All materials collected.");
 
-            if (!string.IsNullOrEmpty(nextSceneName))
-            {
-                SceneManager.LoadScene(nextSceneName);
-            }
+            StartCoroutine(LoadNextScene());
         }
         else
         {
@@ -83,30 +93,65 @@ public class StageGate : MonoBehaviour
         }
     }
 
+    IEnumerator LoadNextScene()
+    {
+        Debug.Log("Preparing to load Level 2...");
+
+        // Wait even if the game is paused.
+        yield return new WaitForSecondsRealtime(1f);
+
+        Debug.Log("Loading Level 2 at Build Index 1");
+
+        SceneManager.LoadScene(1);
+    }
+
     string BuildMissingMessage()
     {
-        int w = Mathf.Max(0, woodNeeded - Inventory.Instance.Get(ItemType.Wood));
-        int i = Mathf.Max(0, ironNeeded - Inventory.Instance.Get(ItemType.Iron));
-        int c = Mathf.Max(0, crystalNeeded - Inventory.Instance.Get(ItemType.Crystal));
+        if (Inventory.Instance == null)
+            return "Inventory not available!";
+
+        int w = Mathf.Max(
+            0,
+            woodNeeded - Inventory.Instance.Get(ItemType.Wood)
+        );
+
+        int i = Mathf.Max(
+            0,
+            ironNeeded - Inventory.Instance.Get(ItemType.Iron)
+        );
+
+        int c = Mathf.Max(
+            0,
+            crystalNeeded - Inventory.Instance.Get(ItemType.Crystal)
+        );
 
         string msg = "You still need:";
+
         if (w > 0) msg += "\n" + w + " Wood";
         if (i > 0) msg += "\n" + i + " Iron";
         if (c > 0) msg += "\n" + c + " Crystal";
+
         return msg;
     }
 
     void ShowMessage(string text)
     {
-        if (messageText == null) return;
-        if (messageRoutine != null) StopCoroutine(messageRoutine);
+        if (messageText == null)
+            return;
+
+        if (messageRoutine != null)
+            StopCoroutine(messageRoutine);
+
         messageRoutine = StartCoroutine(MessageRoutine(text));
     }
 
     IEnumerator MessageRoutine(string text)
     {
         messageText.text = text;
+
         yield return new WaitForSeconds(messageDuration);
+
         messageText.text = "";
+        messageRoutine = null;
     }
 }

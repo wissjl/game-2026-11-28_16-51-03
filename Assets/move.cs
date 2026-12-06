@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class Move : MonoBehaviour
 {
@@ -27,6 +28,10 @@ public class Move : MonoBehaviour
     private const int Fall = 3;
     private const int Land = 5;
 
+    public bool playIntro = true;
+    public float introRunDuration = 2f;
+    private bool isIntroRunning;
+
     void Awake()
     {
         if (anim == null)
@@ -35,9 +40,21 @@ public class Move : MonoBehaviour
         if (rb == null)
             rb = GetComponent<Rigidbody2D>();
     }
+    void Start()
+    {
+        if (playIntro){
+            StartCoroutine(IntroRun());
+        }
+        
+        
+    }
 
     void Update()
     {
+        if (isIntroRunning)
+        {
+            return;
+        }
         // Read horizontal input.
         horizontalInput = 0f;
 
@@ -141,5 +158,36 @@ public class Move : MonoBehaviour
 
         Gizmos.color = Color.yellow;
         Gizmos.DrawWireSphere(groundcheck.position, groundCheckRadius);
+    }
+    IEnumerator IntroRun()
+    {
+        isIntroRunning = true;
+
+        // Face right.
+        Vector3 scale = transform.localScale;
+        scale.x = Mathf.Abs(scale.x);
+        transform.localScale = scale;
+
+        // Play walking/running animation.
+        anim.SetInteger("ani", Walk);
+
+        // Automatically move right.
+        horizontalInput = 1f;
+
+        yield return new WaitForSeconds(introRunDuration);
+
+        // Stop automatic movement.
+        isIntroRunning = false;
+        horizontalInput = 0f;
+
+        rb.linearVelocity = new Vector2(
+            0f,
+            rb.linearVelocity.y
+        );
+
+        // Return to idle.
+        anim.SetInteger("ani", Idle);
+
+        Debug.Log("Intro finished. Player control enabled!");
     }
 }

@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 public class SwordHitbox : MonoBehaviour
 {
-    public int damage = 1;
+    public int damage = 2;
 
     private HashSet<EnemyHealth> hitEnemies = new HashSet<EnemyHealth>();
     private HashSet<BossHealth> hitBosses = new HashSet<BossHealth>();

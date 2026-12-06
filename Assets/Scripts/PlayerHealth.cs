@@ -7,7 +7,7 @@ public class PlayerHealth : MonoBehaviour
     public static PlayerHealth Instance { get; private set; }
 
     [Header("Health")]
-    public int maxHealth = 3;
+    public int maxHealth;
 
     [Header("Invincibility after a hit")]
     public float invincibleTime = 1f;
