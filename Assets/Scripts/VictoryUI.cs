@@ -39,16 +39,22 @@ public class VictoryUI : MonoBehaviour
     public void PlayAgain()
     {
         Time.timeScale = 1f;
-        if (Inventory.Instance != null) Inventory.Instance.ResetAll();
+        Debug.Log("Restarting game...");        
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
-    public void MainMenu()
+    public void Begin()
     {
         Time.timeScale = 1f;
-        if (!string.IsNullOrEmpty(mainMenuScene))
-            SceneManager.LoadScene(mainMenuScene);
-        else
-            Debug.Log("No main menu scene set yet.");
+        Debug.Log("Returning to the beginning...");
+        SceneManager.LoadScene(0);
+    }
+
+
+    public void Exit()
+    {
+        Time.timeScale = 1f;
+        Debug.Log("Exiting game...");
+        Application.Quit();
     }
 }

@@ -39,4 +39,21 @@ public class GameOverUI : MonoBehaviour
 
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
+    public void Begin()
+    {
+        Time.timeScale = 1f;
+
+        if (Inventory.Instance != null)
+            Inventory.Instance.ResetAll();
+
+        SceneManager.LoadScene(0);
+    }
+
+
+    public void Exit()
+    {
+        Time.timeScale = 1f;
+        Debug.Log("Exiting game...");
+        Application.Quit();
+    }
 }

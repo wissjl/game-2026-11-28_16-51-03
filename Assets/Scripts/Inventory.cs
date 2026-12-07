@@ -18,7 +18,6 @@ public class Inventory : MonoBehaviour
             return;
         }
         Instance = this;
-        DontDestroyOnLoad(gameObject);
     }
 
     public void Add(ItemType type, int amount = 1)
